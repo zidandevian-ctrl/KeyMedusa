@@ -421,5 +421,12 @@
         "key": "SATANIC-RANZ",
         "expirydate": "30-12-8025",
         "Allowoffline": true
+    },
+    {
+        "device_id": "16fc9a981b847d2d",
+        "key": "AUTHENTIC-ONEDAY",
+        "expirydate": "03-12-2026",
+        "Allowoffline": true
     }
+    
 ]
